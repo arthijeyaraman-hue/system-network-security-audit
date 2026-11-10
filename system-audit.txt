@@ -1,0 +1,25 @@
+PROJECT: macOS System & Network Security Audit
+ENVIRONMENT: macOS (Personal Learning Environment)
+
+1. Operating System
+OS: macOS
+Version: Generalized macOS version information
+
+2. Hardware
+Processor: Apple Silicon
+Memory: 8 GB RAM
+
+3. Storage
+Storage information reviewed using native system commands.
+Storage details not disclosed.
+Storage details not disclosed.
+
+4. Host Information
+Hostname: REDACTED
+Username: REDACTED
+IP address: REDACTED
+Serial number: NOT COLLECTED
+
+5. Initial Security Notes
+- System information collected using native commands.
+- Sensitive identifiers excluded from the report.
